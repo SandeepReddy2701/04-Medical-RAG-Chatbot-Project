@@ -1,0 +1,29 @@
+# Core
+langchain
+langchain-community
+chromadb
+pypdf
+python-dotenv
+streamlit
+
+# Embeddings & Models
+sentence-transformers
+google-generativeai
+
+#openai
+
+# Utils
+pandas
+numpy
+
+# Voice (Google SpeechRecognition)
+SpeechRecognition
+pyaudio
+
+# Optional Vision
+transformers
+torch
+Pillow
+
+# Optional TTS
+gTTS

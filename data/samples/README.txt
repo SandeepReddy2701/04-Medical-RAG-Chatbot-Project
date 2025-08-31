@@ -1,0 +1,1 @@
+Place sample images (JPG/PNG) and audio here for testing.
